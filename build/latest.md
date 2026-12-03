@@ -1,9 +1,9 @@
 # build: success
 
-- commit: 922a7a9dbfa5f5d848e382400d5d2c07f9c543a7
+- commit: 76b7d585cce4fe8b69e563ababa6fa2ca3013c65
 - ref: main
-- run: https://github.com/plentysoftware/plenty-apps/actions/runs/47202136264
-- time: 2026-12-03T21:04:04Z
+- run: https://github.com/plentysoftware/plenty-apps/actions/runs/47202639982
+- time: 2026-12-03T21:06:21Z
 
 ## Errors
 ```
@@ -105,8 +105,8 @@ w: file:///home/runner/work/plenty-apps/plenty-apps/commons/src/main/kotlin/org/
 > Task :commons:bundleReleaseAar
 > Task :commons:assembleRelease
 > Task :commons:compressDebugJavaRes
-> Task :commons:bundleLibCompileToJarDebug
 > Task :commons:bundleLibRuntimeToJarDebug
+> Task :commons:bundleLibCompileToJarDebug
 > Task :commons:kspDebugUnitTestKotlin
 
 > Task :commons:compileDebugUnitTestKotlin
@@ -117,7 +117,7 @@ w: The argument '-Xcontext-parameters' is redundant for the current language ver
 > Task :commons:compressDebugUnitTestJavaRes
 > Task :commons:extractDebugUnitTestJavaRes
 > Task :commons:testDebugUnitTest
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796331699977.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796331876833.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-apps/plenty-apps/build/reports/problems/problems-report.html
 
@@ -127,7 +127,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 2m 28s
+BUILD SUCCESSFUL in 1m 48s
 51 actionable tasks: 51 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 ```
