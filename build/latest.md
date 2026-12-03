@@ -1,9 +1,9 @@
 # build: success
 
-- commit: a316574519925c753a55290bb405e55524ed4d24
+- commit: 0dd4cd5709a31d39c9b59693175f3c54fc92d49e
 - ref: main
-- run: https://github.com/plentysoftware/plenty-apps/actions/runs/47228232692
-- time: 2026-12-03T23:34:37Z
+- run: https://github.com/plentysoftware/plenty-apps/actions/runs/47228763665
+- time: 2026-12-03T23:37:41Z
 
 ## Errors
 ```
@@ -95,18 +95,18 @@ w: file:///home/runner/work/plenty-apps/plenty-apps/commons/src/main/kotlin/org/
 w: file:///home/runner/work/plenty-apps/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:357:32 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-apps/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:417:32 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
 
+> Task :commons:compileDebugJavaWithJavac
 > Task :commons:compileReleaseJavaWithJavac
 > Task :commons:mergeReleaseGeneratedProguardFiles
 > Task :commons:mergeReleaseConsumerProguardFiles
 > Task :commons:compressReleaseJavaRes
 > Task :commons:mergeReleaseJavaResource
-> Task :commons:compileDebugJavaWithJavac
+> Task :commons:bundleLibRuntimeToJarDebug
 > Task :commons:syncReleaseLibJars
 > Task :commons:bundleReleaseAar
 > Task :commons:assembleRelease
 > Task :commons:compressDebugJavaRes
 > Task :commons:bundleLibCompileToJarDebug
-> Task :commons:bundleLibRuntimeToJarDebug
 > Task :commons:kspDebugUnitTestKotlin
 
 > Task :commons:compileDebugUnitTestKotlin
@@ -117,7 +117,7 @@ w: The argument '-Xcontext-parameters' is redundant for the current language ver
 > Task :commons:compressDebugUnitTestJavaRes
 > Task :commons:extractDebugUnitTestJavaRes
 > Task :commons:testDebugUnitTest
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796340776982.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796340975846.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-apps/plenty-apps/build/reports/problems/problems-report.html
 
@@ -127,7 +127,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 1m 44s
+BUILD SUCCESSFUL in 1m 30s
 51 actionable tasks: 51 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 ```
