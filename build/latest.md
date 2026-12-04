@@ -1,9 +1,9 @@
 # build: success
 
-- commit: 6deb1c551ebb47f6b1fa2bd53e7ef6fcb82c3c6f
+- commit: 92340ae214af3d2925e5223c69ba7f78c6a309bf
 - ref: main
-- run: https://github.com/plentysoftware/plenty-apps/actions/runs/47336084946
-- time: 2026-12-04T12:41:08Z
+- run: https://github.com/plentysoftware/plenty-apps/actions/runs/47338422463
+- time: 2026-12-04T12:55:37Z
 
 ## Errors
 ```
@@ -117,7 +117,7 @@ w: The argument '-Xcontext-parameters' is redundant for the current language ver
 > Task :commons:compressDebugUnitTestJavaRes
 > Task :commons:extractDebugUnitTestJavaRes
 > Task :commons:testDebugUnitTest
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796387923760.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796388828371.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-apps/plenty-apps/build/reports/problems/problems-report.html
 
@@ -127,7 +127,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 2m 29s
+BUILD SUCCESSFUL in 1m 53s
 51 actionable tasks: 51 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 ```
